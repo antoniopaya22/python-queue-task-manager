@@ -1,5 +1,7 @@
 # Python Queue Task Manager
 
+> [!NOTE]
+> **Archived. Not maintained since 2024.** Kept for reference; do not use it in production.
 
 ## Description
 The Python Queue Task Manager is an asynchronous task management system that leverages a queue-based approach to efficiently handle tasks. This system is built using Python and integrates with Apache Airflow, providing a robust and scalable solution for managing complex workflows and task dependencies.
